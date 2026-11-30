@@ -3649,3 +3649,47 @@ figcaption {
     padding-left: 0;
   }
 }
+
+/* Vertically center the logo and name in the navigation bar */
+.navigation-bar .w-nav-brand,
+.navigation-bar .columns-4.w-row {
+  display: flex;
+  align-items: center;
+}
+
+.navigation-bar .w-nav-brand {
+  min-height: 54px;
+}
+
+.navigation-bar .columns-4.w-row {
+  width: auto;
+}
+
+.navigation-bar .columns-4 .w-col-2 {
+  width: auto;
+  flex: 0 0 auto;
+}
+
+.navigation-bar .columns-4 .w-col-10 {
+  width: auto;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.navigation-bar .image-3 {
+  display: block;
+  width: 44px;
+  height: 44px;
+  margin-top: 0;
+}
+
+.navigation-bar .site-name {
+  margin: 0 0 0 10px;
+}
+
+@media screen and (max-width: 767px) {
+  .navigation-bar .image-3 {
+    width: 40px;
+    height: 40px;
+  }
+}
